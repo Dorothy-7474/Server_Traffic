@@ -1,0 +1,25 @@
+Agentic AI 
+Due to the advent of new technology, various new features are added to AI, that made human 
+interaction with machine easier and more reliable. Now a days the use of Generative AI has 
+become more prominent among human interaction and it has become one of the crucial parts 
+of every human activity. In recent years Generative AI has gained significant attention 
+because of its ability to generate image, text, audio, code, music and other form of contents. 
+However, a new development in the field of AI is now gaining attention i.e., Agentic AI. 
+Generative AI and Agentic AI are closely related but they have different purpose. Generative 
+AI respond users by the help of the prompts provided by them, but Agentic AI first knows the 
+goal of the user and makes proper decision based on the user’s interest and it gives 
+satisfactory response. Unlike traditional chatbot which simply gives answer to the questions, 
+Agentic AI can perform sequence of task. It is an extended version of Generative AI since it 
+acts as an individual problem solver by taking Generative AI as a tool. 
+Exploring to the workings of the AI agent, its workflow consists of six phases i.e., Goal, 
+Planning, Action, Observation, Feedback and Adaptation. Firstly, it receives goal from the 
+user and then analyses the objective. In the second stage it divides the complex tasks into 
+smaller tasks. After planning it does the action by accessing tools, databases and other Ai 
+models. Then it sees the result of its action. If the result does not meet the expectations it 
+takes the feedback from the user and modify the plan. 
+An AI agent can be considered a digital entity designed to perform tasks on behalf of a user 
+or organization. It is quite useful in the fields like Cyber Security, Software Development, 
+Digital Forensics etc. 
+The future of Agentic AI will not be simply about creating machines that can act 
+independently. It will be about designing intelligent systems that can work responsibly 
+alongside humans.
